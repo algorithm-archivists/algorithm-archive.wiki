@@ -11,3 +11,13 @@ In June 2018 we decided to not include Python 2 in the AAA anymore. This change 
 ### Related Links
 
 - https://github.com/algorithm-archivists/algorithm-archive/issues/141
+
+## What's the difference to Rosetta Code?
+
+_or "Isn't the AAA the same as Rosetta Code?"_
+
+The AAA is focusing on algorithms and their implementations in different languages. Therefore we provide an explanatory text for each algorithm and include code examples written by the community/contributors.
+
+Rosetta Code on the other hand focuses on languages and their differences.
+
+So both projects have very different focuses, standards and goals.
