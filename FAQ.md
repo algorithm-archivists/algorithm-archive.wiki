@@ -52,7 +52,7 @@ Ultimately, James (Leios) typically writes the chapters and everyone else in the
 
 1. Submit a Pull Request.
 2. Someone from the Algorithm Archivists organization (trusted community members) reviews the code.
-3. The code gets fixed
+3. The code gets fixed.
 4. Repeat 2 and 3 until everyone is happy.
 5. The code gets merged.
 
