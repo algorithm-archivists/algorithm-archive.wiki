@@ -36,7 +36,7 @@ _or "Isn't the AAA the same as Numerical Recipes?"_
 - This text (in principle) has both a broader scope and expects less background knowledge from the reader. Obviously, we are not there yet on either of those goals, but I are doing what I can to get there.
 - This text is also (in principle) more of a modern take on the algorithms. Though NR has obviously been updated since 1986, it is showing it's age.
 
-Ultimately, this book is targeted at a fundamentally different audience than NR (We want people who would watch a youtube video and think, "Oh man. I want to do that!" -- basically hobby programmers)
+Ultimately, this book is targeted at a fundamentally different audience than NR. (We want people who would watch a YouTube video and think, "Oh man. I want to do that!" -- basically hobby programmers)
 
 ### Related Links
 
