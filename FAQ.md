@@ -14,12 +14,53 @@ In June 2018 we decided to not include Python 2 in the AAA anymore. This change 
 
 - https://github.com/algorithm-archivists/algorithm-archive/issues/141
 
-## What's the difference to Rosetta Code?
+## How is this different to Rosetta Code?
 
 _or "Isn't the AAA the same as Rosetta Code?"_
 
-The AAA is focusing on algorithms and their implementations in different languages. Therefore we provide an explanatory text for each algorithm and include code examples written by the community/contributors.
+1. This is fundamentally a book on algorithms, focusing on *understanding* the underlying algorithms. The goal here is to provide a reading experience that allows users to fully implement and understand every algorithm from the ground-up in the language of their choice. It is definitely not a collection of tasks for the community to complete.
+2. The implementations provided here are also meant for understanding and we will always try to only merge code that can be understood completely. Sure, we are lacking the power to review certain languages, but I have no doubt people will come in to do just that. 
+3. We have the goal of providing a full curriculum for different areas of computer science, mathematics, physics, etc. This would mean that anyone wanting to learn the ropes in computational physics (for example) can read our volume on computational physics, and they should be able to fully understand that area of research.
 
-Rosetta Code on the other hand focuses on languages and their differences.
+Ultimately, this is a book and attempts to provide clear descriptions of the algorithms so people don't need to collate papers and resources from other places.
 
-So both projects have very different focuses, standards and goals.
+### Related Links
+
+- https://github.com/algorithm-archivists/algorithm-archive/issues/185
+
+## How is this different to Numerical Recipes?
+
+_or "Isn't the AAA the same as Numerical Recipes?"_
+
+1. First and foremost, our licensing for the code snippets is MIT, and can be used for any project.
+2. This text (in principle) has both a broader scope and expects less background knowledge from the reader. Obviously, we are not there yet on either of those goals, but I are doing what I can to get there.
+3. This text is also (in principle) more of a modern take on the algorithms. Though NR has obviously been updated since 1986, it is showing it's age.
+
+Ultimately, this book is targeted at a fundamentally different audience than NR (We want people who would watch a youtube video and think, "Oh man. I want to do that!" -- basically hobby programmers)
+
+### Related Links
+
+- https://github.com/algorithm-archivists/algorithm-archive/issues/185
+
+## How can I help?
+
+We are currently working on creating a structured submission guide and rules to do so. Currently, we have a [chapter on *How to Contribute*](https://www.algorithm-archive.org/chapters/how_to_contribute.html) and another [chapter on *Version Control*](https://www.algorithm-archive.org/chapters/principles_of_code/version_control.html) for those new to git and github. Admittedly, both of these will be updated soon.
+
+Ultimately, James (Leios) typically writes the chapters and everyone else in the community writes and reviews code. That said, we are open to other people writing chapters, its just that James the review for chapters will likely be really strict.
+
+## How does the review process work?
+
+1. Submit a Pull Request
+2. Someone from the Algorithm Archivists organization (trusted community members) reviews the code
+3. The code is fixed
+4. The code is merged
+
+That's it.
+
+For the most part, we try to review code as soon as we can. That said, chapters are left up for a while so people can talk about them first.
+
+## How do I join the Algorithm Archivists organization?
+
+The primary criterion is trust. Everyone in the Algorithm Archivists organization is able to merge code into the Algorithm Archive, so we need to be sure you understand git and version control, actively care about the quality of the code that is submitted, and are active within the community.
+
+Ultimately, we will contact you about it and ask for you to join the Algorithm Archivists when we think you are ready; however, please ask James (Leios) if you are actively contributing to the Algorithm Archive and feel like you should be a member of the Algorithm Archivists, but we have not contacted you yet.
