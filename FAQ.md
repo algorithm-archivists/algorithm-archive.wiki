@@ -1,4 +1,4 @@
-_or "Once or Sometimes Asked Questions (SOAQ)"_
+_or "Once or Sometimes Asked Questions (OSAQ)"_
 
 ## What's up with Python 2?
 
