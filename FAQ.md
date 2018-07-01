@@ -19,7 +19,7 @@ In June 2018 we decided to not include Python 2 in the AAA anymore. This change 
 _or "Isn't the AAA the same as Rosetta Code?"_
 
 - This is fundamentally a book on algorithms, focusing on *understanding* the underlying algorithms. The goal here is to provide a reading experience that allows users to fully implement and understand every algorithm from the ground-up in the language of their choice. It is definitely not a collection of tasks for the community to complete.
-- The implementations provided here are also meant for understanding and we will always try to only merge code that can be understood completely. Sure, we are lacking the power to review certain languages, but I have no doubt people will come in to do just that. 
+- The implementations provided here are also meant for understanding and we will always try to only merge code that can be understood completely. Sure, we are lacking the power to review certain languages, but I have no doubt people will come in to do just that.
 - We have the goal of providing a full curriculum for different areas of computer science, mathematics, physics, etc. This would mean that anyone wanting to learn the ropes in computational physics (for example) can read our volume on computational physics, and they should be able to fully understand that area of research.
 
 Ultimately, this is a book and attempts to provide clear descriptions of the algorithms so people don't need to collate papers and resources from other places.
@@ -50,10 +50,11 @@ Ultimately, James (Leios) typically writes the chapters and everyone else in the
 
 ## How does the review process work?
 
-1. Submit a Pull Request
-2. Someone from the Algorithm Archivists organization (trusted community members) reviews the code
-3. The code is fixed
-4. The code is merged
+1. Submit a Pull Request.
+2. Someone from the Algorithm Archivists organization (trusted community members) reviews the code.
+3. The code gets fixed
+4. Repeat 2 and 3 until everyone is happy.
+5. The code gets merged.
 
 That's it.
 
