@@ -18,9 +18,9 @@ In June 2018 we decided to not include Python 2 in the AAA anymore. This change 
 
 _or "Isn't the AAA the same as Rosetta Code?"_
 
-1. This is fundamentally a book on algorithms, focusing on *understanding* the underlying algorithms. The goal here is to provide a reading experience that allows users to fully implement and understand every algorithm from the ground-up in the language of their choice. It is definitely not a collection of tasks for the community to complete.
-2. The implementations provided here are also meant for understanding and we will always try to only merge code that can be understood completely. Sure, we are lacking the power to review certain languages, but I have no doubt people will come in to do just that. 
-3. We have the goal of providing a full curriculum for different areas of computer science, mathematics, physics, etc. This would mean that anyone wanting to learn the ropes in computational physics (for example) can read our volume on computational physics, and they should be able to fully understand that area of research.
+- This is fundamentally a book on algorithms, focusing on *understanding* the underlying algorithms. The goal here is to provide a reading experience that allows users to fully implement and understand every algorithm from the ground-up in the language of their choice. It is definitely not a collection of tasks for the community to complete.
+- The implementations provided here are also meant for understanding and we will always try to only merge code that can be understood completely. Sure, we are lacking the power to review certain languages, but I have no doubt people will come in to do just that. 
+- We have the goal of providing a full curriculum for different areas of computer science, mathematics, physics, etc. This would mean that anyone wanting to learn the ropes in computational physics (for example) can read our volume on computational physics, and they should be able to fully understand that area of research.
 
 Ultimately, this is a book and attempts to provide clear descriptions of the algorithms so people don't need to collate papers and resources from other places.
 
@@ -32,9 +32,9 @@ Ultimately, this is a book and attempts to provide clear descriptions of the alg
 
 _or "Isn't the AAA the same as Numerical Recipes?"_
 
-1. First and foremost, our licensing for the code snippets is MIT, and can be used for any project.
-2. This text (in principle) has both a broader scope and expects less background knowledge from the reader. Obviously, we are not there yet on either of those goals, but I are doing what I can to get there.
-3. This text is also (in principle) more of a modern take on the algorithms. Though NR has obviously been updated since 1986, it is showing it's age.
+- First and foremost, our licensing for the code snippets is MIT, and can be used for any project.
+- This text (in principle) has both a broader scope and expects less background knowledge from the reader. Obviously, we are not there yet on either of those goals, but I are doing what I can to get there.
+- This text is also (in principle) more of a modern take on the algorithms. Though NR has obviously been updated since 1986, it is showing it's age.
 
 Ultimately, this book is targeted at a fundamentally different audience than NR (We want people who would watch a youtube video and think, "Oh man. I want to do that!" -- basically hobby programmers)
 
