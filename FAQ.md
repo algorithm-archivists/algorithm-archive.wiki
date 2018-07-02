@@ -46,7 +46,7 @@ Ultimately, this book is targeted at a fundamentally different audience than NR.
 
 We are currently working on creating a structured submission guide and rules to do so. Currently, we have a [chapter on *How to Contribute*](https://www.algorithm-archive.org/chapters/how_to_contribute.html) and another [chapter on *Version Control*](https://www.algorithm-archive.org/chapters/principles_of_code/version_control.html) for those new to git and github. Admittedly, both of these will be updated soon.
 
-Ultimately, James (Leios) typically writes the chapters and everyone else in the community writes and reviews code. That said, we are open to other people writing chapters, its just that James the review for chapters will likely be really strict.
+Ultimately, James (Leios) typically writes the chapters and everyone else in the community writes and reviews code. That said, we are open to other people writing chapters, its just that the review for chapters will likely be really strict.
 
 ## How does the review process work?
 
