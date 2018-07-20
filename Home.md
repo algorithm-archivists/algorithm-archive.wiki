@@ -5,3 +5,4 @@ This wiki is currently under construction and therefore not complete by any mean
 ### Contents
 
 - [FAQ](https://github.com/algorithm-archivists/algorithm-archive/wiki/FAQ)
+- [How to Contribute](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute)
