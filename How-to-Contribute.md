@@ -45,11 +45,11 @@ Now that you have all the tools ready, it's time to create your own copy of the 
 This can be done by forking the AAA-repository.
 To fork the AAA-repo simply go to the [AAA GitHub page](https://github.com/algorithm-archivists/algorithm-archive) and click the `Fork` button.
 
-![algorithm-archivists algorithm-archive GitHub Fork](https://i.imgur.com/A2X3EVy.png)
+![algorithm-archivists algorithm-archive GitHub Fork](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/Screen_Shot_2018-07-05_at_00.45.04_algorithm-archivists_algorithm-archive_GitHub_Fork.png)
 
 You just created your own copy of the AAA-repo as shown in this image:
 
-![git overview forking](https://i.imgur.com/l7euupl.png)
+![git overview forking](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/git_overview_forking.png)
 
 ### Step 2.2 - Cloning your AAA
 
@@ -59,7 +59,7 @@ Cloning is pretty simple.
 First you need to retrieve the URL of your AAA-repo.
 You can find it on the GitHub site of your AAA-repo as shown in this image:
 
-![julianschacher algorithm-archive GitHub Clone](https://i.imgur.com/p10Kh2i.png)
+![julianschacher algorithm-archive GitHub Clone](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/Screen_Shot_2018-07-05_at_00.48.03_julianschacher_algorithm-archive_GitHub_Clone.png)
 
 After you got it, you just need to type the following command into your terminal and the AAA-repo will be cloned into your current directory:
 
@@ -68,11 +68,11 @@ git clone https://github.com/your-name/algorithm-archive.git
 ```
 
 With this command you just did the following:
-![git overview cloning](https://i.imgur.com/XvOQttQ.png)
+![git overview cloning](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/git_overview_cloning.png)
 
 Once Git cloned the AAA-repo, you should see the following after navigating into the new directory (`cd algorithm-archive`) and running `ls`:
 
-![algorithm-archive local ls](https://i.imgur.com/j45TPrW.png)
+![algorithm-archive local ls](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/Screen_Shot_2018-07-20_at_04.00.40_algorithm-archive_local_ls.png)
 
 ### Step 2.3 - Building and running the AAA
 
@@ -90,12 +90,12 @@ gitbook serve
 ```
 
 Once the command finishes, your terminal should've roughly print out the following:
-![algorithm-archive local gitbook serve](https://i.imgur.com/5aB9hBn.png)
+![algorithm-archive local gitbook serve](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/Screen_Shot_2018-07-20_at_03.58.40_algorithm-archive_local_gitbook_serve.png)
 
 This indicates that you successfully built the AAA! You can check your local AAA out, by navigating to http://localhost:4000 in your browser.
 
 Here you can see the AAA, just like it is on [algorithm-archive.org](https://algorithm-archive.org):
-![algorithm-archive local site](https://i.imgur.com/aXu8wIx.png)
+![algorithm-archive local site](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/Screen_Shot_2018-07-20_at_04.28.30_algorithm-archive_local_site.png)
 
 ## Step 3 - Submitting Code
 
@@ -110,10 +110,10 @@ git remote -v
 ```
 
 And you should see the following output:
-![algorithm-archive local git remote without upstream](https://i.imgur.com/cbKeApB.png)
+![algorithm-archive local git remote without upstream](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/Screen_Shot_2018-07-05_at_01.18.54_algorithm-archive_local_git_remote_without_upstream.png)
 
 That means, that you have only the origin remote:
-![git overview remotes origin](https://i.imgur.com/a5Pn1kA.png)
+![git overview remotes origin](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/git_overview_remotes_origin.png)
 
 This `origin` remote is a connection to your own AAA-repo on GitHub. This connection was automatically created by `Git`, when you cloned your AAA-repo.
 But to be able to get the latest updates of the original AAA, you also need to have a connection to the algorithm-archivist's version of the AAA-repo on GitHub.
@@ -127,10 +127,10 @@ git remote add upstream https://github.com/algorithm-archivists/algorithm-archiv
 ```
 
 Now you can print out your remotes again (with `git remote -v`) and you should see:
-![algorithm-archive local git remote with upstream](https://i.imgur.com/E5SCZnn.png)
+![algorithm-archive local git remote with upstream](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/creen_Shot_2018-07-05_at_01.26.48_algorithm-archive_local_git_remote_with_upstream.png)
 
 So your situation now looks like this:
-![git overview remotes origin and upstream](https://i.imgur.com/v7Z72Om.png)
+![git overview remotes origin and upstream](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/git_overview_remotes_origin_and_upstream.png)
 
 Now that you have all the remotes you need, you can update your local and your GitHub AAA-repo, by running the following three commands:
 
@@ -151,7 +151,7 @@ This branch should always stay up-to-date to `upstream` and shouldn't be manuall
 That's why you need to create your own branch, when you want to add code or similar stuff to the AAA-repo.
 
 Your local AAA-repo as well as your GitHub AAA-repo and the algorithm-archivist's GitHub AAA-repo have this master branch as shown in this image:
-![git overview branches master](https://i.imgur.com/Drw76eV.png)
+![git overview branches master](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/git_overview_branches_master.png)
 
 See it like this: The `master` branch is mirroring the current state of the AAA.
 You don't want to destroy this mirror by adding your own code to it. That's why you need to create your own branch.
@@ -163,7 +163,7 @@ git branch chosen_algorithm_in_python
 
 This command just created a new branch with the name `chosen_algorithm_in_python`.
 The following image shows the new branch (here called `other`and in red):
-![git overview branches local other](https://i.imgur.com/BPg70T3.png)
+![git overview branches local other](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/git_overview_branches_local_other.png)
 
 But you're still on your `master` branch.
 To switch the branch, just type:
@@ -173,7 +173,7 @@ git checkout chosen_algorithm_in_python
 ```
 
 The little arrow (also marked in red) indicates that you now switched to the `chosen_algorithm_in_python` (here `other`) branch - you checked this branch out:
-![git overview branches local other checkout](https://i.imgur.com/MfTTpUN.png)
+![git overview branches local other checkout](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/git_overview_branches_local_other_checkout.png)
 
 Here you can change the files, you need to change, so that the AAA can get an python implementation of the chosen algorithm.
 What exactly you need to change and all further steps like how to get your branch `merged` (i.e. get the stuff from your new branch into the `master` branch), will be described in the following steps.
@@ -205,7 +205,7 @@ In this directory you first need to create a new code directory for your languag
 After you created the new directory for your code, you can simply add all code files of the algorithm implementation.
 
 A correct directory structure should look like this (let's imagine you added Bubble Sort - Python):
-![directory structure bubble sort python](https://i.imgur.com/gSewoqU.png)
+![directory structure bubble sort python](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/directory_structure_Bubble_Sort_Python.png)
 
 Now that you added all the files to the new directory, your code is in the AAA, but it doesn't show up.
 What you need to do, for it to show up, is fairly simple.
@@ -224,7 +224,7 @@ The other places often just target specific functions (for example just a `Sort(
 To identify which exact function is needed, run the book (described in [Step 2.3](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-23---building-and-running-the-aaa)) via `gitbook serve` and go to each code example.
 
 In this image you can see which code imports correspond to which code examples (here: [Euclidean Algorithm](https://www.algorithm-archive.org/chapters/algorithms/euclidean_algorithm/euclidean_algorithm.html) with Python code):
-![Euclidean Algorithm code imports python](https://i.imgur.com/2DEqDj6.png)
+![Euclidean Algorithm code imports python](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/Euclidean_Algorithm_code_imports_python.png)
 
 So for each of these places, where code gets imported, you need to add the following above the `{% endmethod %}` of each place:
 
@@ -253,7 +253,7 @@ The identifier is simply the file ending of the language, you want to add.
 >  "name": "Python"
 > }
 > ```
-> 
+>
 > Please don't forget to add a comma after the last curly bracket of the previous entry.
 > The `abbrevation_of_your_language` is then the `multLangIdentifier` you need.
 
@@ -314,7 +314,7 @@ Make sure to put the message in quotes to avoid problems.
 
 After you ran this command, you just committed your changes to your local branch:
 
-![git overview branches local other new commit](https://i.imgur.com/rU7bYDs.png)
+![git overview branches local other new commit](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/git_overview_branches_local_other_new_commit.png)
 
 If you make modifications in the future, simply create a new commit the way described above.
 
@@ -328,7 +328,7 @@ git push --set-upstream origin your-branch-name
 ```
 After running that, you'll just need to insert your credentials and Git will push your branch and its changes to GitHub and set up the default remote, Git pushes and pulls from (`origin`).
 This means, that you have your branch and latest commit(s) now on your fork of the AAA-repo on GitHub:
-![git overview pushing GitHub fork new branch other new commit](https://i.imgur.com/xUeV81U.png)
+![git overview pushing GitHub fork new branch other new commit](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/git_overview_pushing_GitHub_fork_new_branch_other_new_commit.png)
 
 Since all that is set up now, you can easily push changes to GitHub, by running
 ```
@@ -367,18 +367,18 @@ A Pull Request is basically a request to the main AAA (i.e. the algorithm-archiv
 In your case it's a request to merge the branch you created with your new implementation into the master branch.
 This is the way your code can get into the AAA and appear on [algorithm-archive.org](https://www.algorithm-archive.org).
 In this graphic you can see, what connection a Pull Request is:
-![git overview GitHub Pull Request](https://i.imgur.com/FkQ4vCh.png)
+![git overview GitHub Pull Request](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/git_overview_GitHub_Pull_Request.png)
 
 So let's create a Pull Request!
 First of all, you need to navigate to your GitHub fork of the AAA. There you can click one of the buttons shown in this image:
-![Buttons for creating a Pull Request](https://i.imgur.com/bChniUc.png)
+![Buttons for creating a Pull Request](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/Screen_Shot_2018-07-20_at_02.25.17_Buttons_for_creating_a_Pull_Request.png)
 
 After clicking one of these buttons, you need to make sure, that the right branches are selected.
 You can see that in the following image: On the right side, `algorithm-archivists/algorithm-archive` and `master` should be selected and on the left side `your-name/algorithm-archive` and `name-of-your-branch`.
-![Pull Request branches](https://i.imgur.com/XmqdBDp.png)
+![Pull Request branches](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/Screen_Shot_2018-07-20_at_02.34.28_Pull_Request_branches.png)
 
 If the right things are selected, you just need to click the `Create pull request` button:
-![Pull Request first Create Pull Request button](https://i.imgur.com/tzpVd3N.png)
+![Pull Request first Create Pull Request button](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/Screen_Shot_2018-07-20_at_02.41.21_Pull_Request_first_Create_Pull_Request_button.png)
 
 Now you're given an interface, where you can insert a title and a description for your Pull Request.
 For the title, you should choose a sort descriptive title.
@@ -389,7 +389,7 @@ If you encountered a problem, have a question or would just like to say somethin
 If you don't, just leave it empty.
 
 After you entered everything, you can go ahead and click the `Create Pull Request` button.
-![Pull Request title and description Create Pull Request button](https://i.imgur.com/imteD43.png)
+![Pull Request title and description Create Pull Request button](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/Screen_Shot_2018-07-20_at_02.49.10_Pull_Request_title_and_description_Create_Pull_Request_button.png)
 
 With the press of this button, you just created a Pull Request! Congratulations!
 
