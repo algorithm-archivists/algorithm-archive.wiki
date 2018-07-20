@@ -127,7 +127,7 @@ git remote add upstream https://github.com/algorithm-archivists/algorithm-archiv
 ```
 
 Now you can print out your remotes again (with `git remote -v`) and you should see:
-![algorithm-archive local git remote with upstream](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/creen_Shot_2018-07-05_at_01.26.48_algorithm-archive_local_git_remote_with_upstream.png)
+![algorithm-archive local git remote with upstream](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/Screen_Shot_2018-07-05_at_01.26.48_algorithm-archive_local_git_remote_with_upstream.png)
 
 So your situation now looks like this:
 ![git overview remotes origin and upstream](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/git_overview_remotes_origin_and_upstream.png)
