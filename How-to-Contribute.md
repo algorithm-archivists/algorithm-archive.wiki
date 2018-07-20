@@ -221,7 +221,7 @@ There you need to identify all instances of:
 The instances mark places, where code gets imported into the page.
 The very last place should import all files you created.
 The other places often just target specific functions (for example just a `Sort()` function as an explanation, but not all other code).
-To identify which exact function is needed, run the book (described in Step 2.3) via `gitbook serve` and go to each code example.
+To identify which exact function is needed, run the book (described in [Step 2.3](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-23---building-and-running-the-aaa)) via `gitbook serve` and go to each code example.
 
 In this image you can see which code imports correspond to which code examples (here: [Euclidean Algorithm](https://www.algorithm-archive.org/chapters/algorithms/euclidean_algorithm/euclidean_algorithm.html) with Python code):
 ![Euclidean Algorithm code imports python](https://i.imgur.com/2DEqDj6.png)
@@ -402,5 +402,5 @@ If they are, they will approve your your Pull Request and merge it. Then your co
 ### Some Things to Keep in Mind
 
 - Always make sure to branch.
-- Make sure to always update your `master` branches, before you create a new PR.
+- Make sure to always update your `master` branches, before you create a new PR. (described at the end of [Step 3.1](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-31---upstream-and-origin) or [here](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#updating-the-local-master-branch---explanation))
 - You can always talk with us and engage with the AAA-community via another medium on [Discord](https://discord.gg/Pr2E9S6).
