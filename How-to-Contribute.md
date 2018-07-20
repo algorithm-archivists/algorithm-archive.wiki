@@ -214,7 +214,7 @@ There you need to identify all instances of:
 
 ```
 {% method %}
-// multiple lines here
+// code in multiple languages is imported here
 {% endmethod %}
 ```
 
@@ -242,10 +242,18 @@ The identifier is simply the file ending of the language, you want to add.
 > ```
 > {
 >  "lang": "abbrevation_of_your_language",    <- should be all lowercase
->  "name": "name_of_your_language"
+>  "name": "name_of_your_language"            <- will be displayed on the website
 > }
 > ```
+> For example:
 >
+> ```
+> {
+>  "lang": "py",
+>  "name": "Python"
+> }
+> ```
+> 
 > Please don't forget to add a comma after the last curly bracket of the previous entry.
 > The `abbrevation_of_your_language` is then the `multLangIdentifier` you need.
 
