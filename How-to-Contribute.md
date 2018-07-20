@@ -310,7 +310,7 @@ After you ran this command, you just committed your changes to your local branch
 
 If you make modifications in the future, simply create a new commit the way described above.
 
-### Step 3.5 - Pushing (and pulling) to(/from) GitHub
+### Step 3.5 - Pushing (and pulling) to (from) GitHub
 
 Now that you made your first commits, you also need to push them to GitHub.
 This is fairly simple.
@@ -402,5 +402,5 @@ If they are, they will approve your your Pull Request and merge it. Then your co
 ### Some Things to Keep in Mind
 
 - Always make sure to branch.
-- Make sure, to update your local (and forks) `master` branch before you create a new PR.
+- Make sure to always update your `master` branches, before you create a new PR.
 - You can always talk with us and engage with the AAA-community via another medium on [Discord](https://discord.gg/Pr2E9S6).
