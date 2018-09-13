@@ -7,6 +7,27 @@ If you encounter any questions and problems, feel free to hit us up on [Discord]
 
 So no more introduction and let's get started!
 
+## Table of Contents
+
+- [Step 1 - Getting the Tools set up](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-1---getting-the-tools-set-up)
+  - [Step 1.1 - Git](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-11---git)
+  - [Step 1.2 - GitBook](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-12---gitbook)
+  - [Step 1.3 - `.editorconfig`](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-13---editorconfig)
+- [Step 2 - Getting the AAA to run locally](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-2---getting-the-aaa-to-run-locally)
+  - [Step 2.1 - Forking the AAA](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-21---forking-the-aaa)
+  - [Step 2.2 - Cloning the AAA](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-22---cloning-your-aaa)
+  - [Step 2.3 - Building and running the AAA](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-23---building-and-running-the-aaa)
+- [Step 3 - Submitting Code](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-3---submitting-code)
+  - [Step 3.1 - upstream and origin](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-31---upstream-and-origin)
+  - [Step 3.2 - Branching](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-32---branching)
+  - [Step 3.3 - Adding code to your AAA-repo](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-33---adding-code-to-your-aaa-repo)
+  - [Step 3.4 - Committing](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-34---committing)
+  - [Step 3.5 - Pushing (and pulling) to (from) GitHub](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-35---pushing-and-pulling-to-from-github)
+  - [Updating the local master branch - explanation](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#updating-the-local-master-branch---explanation)
+  - [Step 3.6 - Creating a Pull Request](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-36---creating-a-pull-request)
+  - [Step 3.7 After the Pull Request: the Review](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-37-after-the-pull-request-the-review)
+  - [Some Things to Keep in Mind](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#some-things-to-keep-in-mind)
+
 ## Step 1 - Getting the Tools set up
 
 ### Step 1.1 - Git
@@ -29,7 +50,7 @@ After you downloaded and installed Node.js, you can go ahead and download GitBoo
 npm install gitbook-cli -g
 ```
 
-### Step 1.3 - .editorconfig
+### Step 1.3 - `.editorconfig`
 
 As the last part of Step 1 you can also try, to set up your editor, to accept an `.editorconfig`.
 The `.editorconfig` is a file, which holds certain rules for different files.
