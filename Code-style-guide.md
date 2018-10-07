@@ -40,5 +40,3 @@ Coding standard is [PSR-2](https://www.php-fig.org/psr/psr-2/).
 
 ## Python
 The coding standard is [PEP 8](https://www.python.org/dev/peps/pep-0008/).
-
-**Functions** and variables should be in `snake_case`.
