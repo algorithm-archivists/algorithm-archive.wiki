@@ -6,6 +6,7 @@
   * `int myFunction(int a, int b, int c)` instead of `int myFunction(int a,int b,int c){`
   * `for (int i = 0; i < n; i++) {` instead of `for(int i=0;i<n;i++){`
 * Always go for readability over performance or compactness. Don't use clever shortcuts if you could express something in ways that would be easier to understand.
+* You can look up indentation rules for most languages in [.editorconfig](https://github.com/algorithm-archivists/algorithm-archive/blob/master/.editorconfig) if they're not mentioned here.
 * If something is not mentioned here, stick to the best practices or a common style guide for your language.
 
 
