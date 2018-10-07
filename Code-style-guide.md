@@ -41,3 +41,8 @@ Coding standard is [PSR-2](https://www.php-fig.org/psr/psr-2/).
 
 ## Python
 The coding standard is [PEP 8](https://www.python.org/dev/peps/pep-0008/).
+
+## Golang
+Golang has a great tool called [goimports](https://godoc.org/golang.org/x/tools/cmd/goimports) which helps you a great deal in writing consistent and good looking code.
+
+The Go team also released a [style guide](https://golang.org/doc/effective_go.html). In addition to that they  collected the most frequent style comments in [code reviews](https://github.com/golang/go/wiki/CodeReviewComments)
