@@ -1,3 +1,9 @@
+## Table of contents
+* [General rules](#general-rules)
+* [JavaScript](#javascript)
+* [PHP](#php)
+* [Python](#python)
+
 ## General rules
 
 * Before you start to work on a code example, look at other code examples in your language, if possible.
@@ -17,6 +23,9 @@ Try to write modern JavaScript code. The code examples in the Arcane Algorithm A
 
 ### Indentation
 Always indent your JavaScript code with 2 spaces. The same goes for JSON.
+
+### Curly braces
+Put curly braces for functions/methods and control structures on the *same* line.
 
 ### Variable declarations
 Always declare variables as `const`, unless you have to modify them, in which case you should declare them as `let`. There is no good reason to use `var`.
