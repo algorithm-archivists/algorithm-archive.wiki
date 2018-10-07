@@ -43,13 +43,14 @@ Write code that works in both, especially in Node. Use `console.log()` for outpu
 ## PHP
 
 ### General
-Coding standard is [PSR-2](https://www.php-fig.org/psr/psr-2/). 
+Coding standard is [PSR-2](https://www.php-fig.org/psr/psr-2/). We prefer to use newest PHP 7 version with `declare(strict_types=1)` and use types in where possible.
 
 ### Indentation
 Always indent your PHP code with 4 spaces.
 
 ### Naming conventions
-Name all functions which are defined outside of classes in `snake_case` style. Reason for that is keep them consistent with naming of PHP core functions. Variables on the other hand should always be in `camelCase` format.
+Name all functions which are defined outside of classes in `snake_case` style. Reason for that is keep them consistent with naming of PHP core functions. On the other hand, functions defined inside classes should be defined `camelCase`.
+Variables should always be in `camelCase` format.
 
 ### Braces
 While using braces as PSR-2 requires, it's necessary to place them on new line.
