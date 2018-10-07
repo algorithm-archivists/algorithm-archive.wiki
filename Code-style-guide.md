@@ -52,8 +52,8 @@ Always indent your PHP code with 4 spaces.
 Name all functions which are defined outside of classes in `snake_case` style. Reason for that is keep them consistent with naming of PHP core functions. On the other hand, functions defined inside classes should be defined `camelCase`.
 Variables should always be in `camelCase` format.
 
-### Braces
-While using braces as PSR-2 requires, it's necessary to place them on new line.
+### Curly braces
+While using braces for functions/conditions as PSR-2 requires, it's necessary to place them on new line.
 
 
 ## Python
