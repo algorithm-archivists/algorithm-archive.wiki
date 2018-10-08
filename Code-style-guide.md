@@ -1,5 +1,6 @@
 ## Table of contents
 * [General rules](#general-rules)
+* [Golang](#golang)
 * [JavaScript](#javascript)
 * [PHP](#php)
 * [Python](#python)
@@ -14,6 +15,11 @@
 * Always go for readability over performance or compactness. Don't use clever shortcuts if you could express something in ways that would be easier to understand.
 * You can look up indentation rules for most languages in [.editorconfig](https://github.com/algorithm-archivists/algorithm-archive/blob/master/.editorconfig) if they're not mentioned here.
 * If something is not mentioned here, stick to the best practices or a common style guide for your language.
+
+## Golang
+Golang has a great tool called [goimports](https://godoc.org/golang.org/x/tools/cmd/goimports) which helps you a great deal in writing consistent and good looking code.
+
+The Go team also released a [style guide](https://golang.org/doc/effective_go.html). In addition to that they  collected the most frequent style comments in [code reviews](https://github.com/golang/go/wiki/CodeReviewComments)
 
 
 ## JavaScript
@@ -58,8 +64,3 @@ While using braces for functions/conditions as PSR-2 requires, it's necessary to
 
 ## Python
 The coding standard is [PEP 8](https://www.python.org/dev/peps/pep-0008/).
-
-## Golang
-Golang has a great tool called [goimports](https://godoc.org/golang.org/x/tools/cmd/goimports) which helps you a great deal in writing consistent and good looking code.
-
-The Go team also released a [style guide](https://golang.org/doc/effective_go.html). In addition to that they  collected the most frequent style comments in [code reviews](https://github.com/golang/go/wiki/CodeReviewComments)
