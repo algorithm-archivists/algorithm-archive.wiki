@@ -7,8 +7,8 @@
 
 ## General rules
 
-* Before you start to work on a code example, look at other code examples in your language, if possible.
-* Space things out to improve readability. Code needs room to breath.
+* Before you start working on a code example, look at other code examples in your language if possible.
+* Space things out to improve readability. Code needs room to breathe.
   * `x = 3;` instead of `x=3;`
   * `int myFunction(int a, int b, int c)` instead of `int myFunction(int a,int b,int c){`
   * `for (int i = 0; i < n; i++) {` instead of `for(int i=0;i<n;i++){`
@@ -19,7 +19,7 @@
 ## Golang
 Golang has a great tool called [goimports](https://godoc.org/golang.org/x/tools/cmd/goimports) which helps you a great deal in writing consistent and good looking code.
 
-The Go team also released a [style guide](https://golang.org/doc/effective_go.html). In addition to that they  collected the most frequent style comments in [code reviews](https://github.com/golang/go/wiki/CodeReviewComments)
+The Go team also released a [style guide](https://golang.org/doc/effective_go.html). In addition to that, they collected the most frequent style comments in [code reviews](https://github.com/golang/go/wiki/CodeReviewComments)
 
 
 ## JavaScript
