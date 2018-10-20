@@ -304,7 +304,7 @@ And in the last place, where no line-ranges are needed, it looks like this:
 ```
 
 Now you can run `gitbook serve` again (or just let it rebuild automatically, if it is still running) and look at the page of the algorithm you're targeting again.
-You should now be able to select your chosen language at the top and you should see the your code at all places where code example should be.
+You should now be able to select your chosen language at the top and you should see your code in all places where code examples should be.
 
 If that's not the case and something went wrong, please check that you imported everything in the correct way.
 If problems still exist, feel free to contact us on [Discord](https://discord.gg/Pr2E9S6).
@@ -382,7 +382,7 @@ git push origin master
 
 ### Step 3.6 - Creating a Pull Request
 
-Now that you learned all the steps that enable you to properly use Git to add implementations to the AAA, just one thing is left: The Pull Request.
+Now that you followed all the steps that enable you to properly use Git to add implementations to the AAA, just one thing is left: The Pull Request.
 
 A Pull Request is basically a request to the main AAA (i.e. the algorithm-archivists' AAA) to merge one of your branches into one of the algorithm-archivists' branches of the AAA.
 In your case, it's a request to merge the branch you created with your new implementation into the master branch.
