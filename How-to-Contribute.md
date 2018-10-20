@@ -254,7 +254,7 @@ So for each of these places where code gets imported, you need to add the follow
 [import:maybeLineRange, lang="highlightIdentifier"](path/to/code)
 ```
 
-The `multLangIdentifier` is important for gitbook to provide the language switcher that you see at the top of the algorithm pages.
+The `multLangIdentifier` is important for GitBook to provide the language switcher that you see at the top of the algorithm pages.
 The identifier is simply the file ending of the language you want to add.
 
 > If you add a new language to the AAA, there is no `multLangIdentifier` existent for it yet.
@@ -382,7 +382,7 @@ git push origin master
 
 ### Step 3.6 - Creating a Pull Request
 
-Now that you learned all the steps that enable you to properly use git to add implementations to the AAA, just one thing is left: The Pull Request.
+Now that you learned all the steps that enable you to properly use Git to add implementations to the AAA, just one thing is left: The Pull Request.
 
 A Pull Request is basically a request to the main AAA (i.e. the algorithm-archivists' AAA) to merge one of your branches into one of the algorithm-archivists' branches of the AAA.
 In your case, it's a request to merge the branch you created with your new implementation into the master branch.

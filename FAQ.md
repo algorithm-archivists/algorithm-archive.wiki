@@ -44,7 +44,7 @@ Ultimately, this book is targeted at a fundamentally different audience than NR.
 
 ## How can I help?
 
-We are currently working on creating a structured submission guide and rules to do so. Currently, we have a [chapter on *How to Contribute*](https://www.algorithm-archive.org/chapters/how_to_contribute.html) and another [chapter on *Version Control*](https://www.algorithm-archive.org/chapters/principles_of_code/version_control.html) for those new to git and github. Admittedly, both of these will be updated soon.
+We are currently working on creating a structured submission guide and rules to do so. Currently, we have a [chapter on *How to Contribute*](https://www.algorithm-archive.org/chapters/how_to_contribute.html) and another [chapter on *Version Control*](https://www.algorithm-archive.org/chapters/principles_of_code/version_control.html) for those new to Git and GitHub. Admittedly, both of these will be updated soon.
 
 Ultimately, James (Leios) typically writes the chapters and everyone else in the community writes and reviews code. That said, we are open to other people writing chapters, its just that the review for chapters will likely be really strict.
 
@@ -62,6 +62,6 @@ For the most part, we try to review code as soon as we can. That said, chapters 
 
 ## How do I join the Algorithm Archivists organization?
 
-The primary criterion is trust. Everyone in the Algorithm Archivists organization is able to merge code into the Algorithm Archive, so we need to be sure you understand git and version control, actively care about the quality of the code that is submitted, and are active within the community.
+The primary criterion is trust. Everyone in the Algorithm Archivists organization is able to merge code into the Algorithm Archive, so we need to be sure you understand Git and version control, actively care about the quality of the code that is submitted, and are active within the community.
 
 Ultimately, we will contact you about it and ask for you to join the Algorithm Archivists when we think you are ready; however, please ask James (Leios) if you are actively contributing to the Algorithm Archive and feel like you should be a member of the Algorithm Archivists, but we have not contacted you yet.
