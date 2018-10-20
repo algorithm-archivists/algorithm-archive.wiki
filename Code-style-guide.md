@@ -11,10 +11,12 @@
 * Space things out to improve readability. Code needs room to breathe.
   * `x = 3;` instead of `x=3;`
   * `int myFunction(int a, int b, int c)` instead of `int myFunction(int a,int b,int c){`
-  * `for (int i = 0; i < n; i++) {` instead of `for(int i=0;i<n;i++){`
-* Always go for readability over performance or compactness. Don't use clever shortcuts if you could express something in ways that would be easier to understand.
+  * `for (size_t i = 0; i < n; i++) {` instead of `for(size_t i=0;i<n;i++){`
+* Always go for readability over performance or compactness. Don't use clever shortcuts if you could express something in ways that would be easier to understand. Your code should be readable and understandable to everyone -- especially those who are new to the language!
 * You can look up indentation rules for most languages in [.editorconfig](https://github.com/algorithm-archivists/algorithm-archive/blob/master/.editorconfig) if they're not mentioned here.
 * If something is not mentioned here, stick to the best practices or a common style guide for your language.
+* Remember that your code will be displayed in this book, so try to keep to around 80 columns and try to remove any visual clutter.
+* Keep variable names clean and understandable
 
 ## Golang
 Golang has a great tool called [goimports](https://godoc.org/golang.org/x/tools/cmd/goimports) which helps you a great deal in writing consistent and good looking code.
