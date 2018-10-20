@@ -196,7 +196,7 @@ git checkout chosen_algorithm_in_python
 The little arrow (also marked in red) indicates that you now switched to the `chosen_algorithm_in_python` (here `other`) branch - you checked out this branch:
 ![git overview branches local other checkout](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/git_overview_branches_local_other_checkout.png)
 
-Here you can change the files you need to change so that the AAA can get an python implementation of the chosen algorithm.
+Here you can change the files you need to change so that the AAA can get an Python implementation of the chosen algorithm.
 What exactly you need to change and all further steps like how to get your branch `merged` (i.e. get the stuff from your new branch into the `master` branch) will be described in the following steps.
 
 ### Step 3.3 - Adding code to your AAA-repo
@@ -282,7 +282,7 @@ The `highlightIdentifier` is another story though; here, you need to look at the
 As an alternative, you can just look at the following folder: https://github.com/algorithm-archivists/highlight.js/tree/master/src/languages and use the name (without extension) of the file corresponding to your language.
 If you can't figure out what to input or it just doesn't work, just leave the `highlightIdentifier` blank and mention your issue later in the submission (Pull Request).
 
-So, importing python into the markdown file of the Euclidean Algorithm looks in the first two places like this:
+So, importing Python into the markdown file of the Euclidean Algorithm looks in the first two places like this:
 
 ```
 {% sample lang="py" %}
