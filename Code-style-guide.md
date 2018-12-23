@@ -4,6 +4,7 @@
 * [JavaScript](#javascript)
 * [PHP](#php)
 * [Python](#python)
+* [Nim](#nim)
 
 ## General rules
 
@@ -66,3 +67,6 @@ While using braces for functions/conditions as PSR-2 requires, it's necessary to
 
 ## Python
 The coding standard is [PEP 8](https://www.python.org/dev/peps/pep-0008/).
+
+## Nim
+Please follow the official [nim style guide](https://nim-lang.org/docs/nep1.html).
