@@ -1,1 +1,0 @@
-If you wish to submit a new chapter to the Algorithm Archive, please contact James Schloss (Leios).
