@@ -1,9 +1,9 @@
 In this guide you will learn step-by-step how to contribute to the Arcane Algorithm Archive (AAA).
-It seems to be quite long, but since it includes a lot of images and is going in small steps, it's easy and not too long to read.
+It seems to be quite long, but since it includes a lot of images and consists of small steps, it's easy and not too long to read.
 This page describes the steps of adding an implementation of an algorithm, but it gives much valuable information in general.
 So if you just want to make an edit, want to improve an implementation or something else, this page should still be useful.
 
-If you encounter any questions and problems, feel free to hit us up on [Discord](https://discord.gg/Pr2E9S6).
+If you encounter any questions or problems, feel free to hit us up on [Discord](https://discord.gg/XRxWqdq).
 
 So no more introduction and let's get started!
 
@@ -23,7 +23,7 @@ So no more introduction and let's get started!
   - [Step 3.3 - Adding code to your AAA-repo](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-33---adding-code-to-your-aaa-repo)
   - [Step 3.4 - Committing](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-34---committing)
   - [Step 3.5 - Pushing (and pulling) to (from) GitHub](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-35---pushing-and-pulling-to-from-github)
-  - [Updating the local master branch - explanation](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#updating-the-local-master-branch---explanation)
+  - [Updating the master branch - explanation](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#updating-the-master-branch---explanation)
   - [Step 3.6 - Creating a Pull Request](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-36---creating-a-pull-request)
   - [Step 3.7 After the Pull Request: The Review](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-37-after-the-pull-request-the-review)
   - [Some Things to Keep in Mind](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#some-things-to-keep-in-mind)
@@ -54,9 +54,9 @@ npm install gitbook-cli -g
 
 As the last part of Step 1 you can also try to set up your editor to accept an `.editorconfig`.
 The `.editorconfig` is a file which holds certain rules for formatting files in different programming languages.
-The AAA has its own [`.editorconfig`](https://github.com/algorithm-archivists/algorithm-archive/blob/master/.editorconfig), made so that all files comply with a certain standard.
+The AAA has its own [`.editorconfig`](https://github.com/algorithm-archivists/algorithm-archive/blob/master/.editorconfig) made so that all files comply with a certain standard.
 
-This page provides an overview for many editors and, if necessary, links to extensions/plugins to support an `.editorconfig`: <https://editorconfig.org/#download>
+This page provides an overview showing the supported editors and, if necessary, links to extensions/plugins to support an `.editorconfig`: <https://editorconfig.org/#download>
 
 ## Step 2 - Getting the AAA to run locally
 
@@ -76,7 +76,9 @@ You just created your own copy of the AAA-repo as shown in this image:
 
 Since you have your own copy of the AAA-repo on GitHub now, you just need to clone it to your machine.
 This will get your whole repo with its commit history (commits will be explained later) on your machine as well as some other things.
+
 Cloning is pretty simple:
+
 First you need to retrieve the URL of your AAA-repo.
 You can find it on the GitHub site of your AAA-repo as shown in this image:
 
@@ -123,7 +125,7 @@ Here you can see the AAA, just like it is on [algorithm-archive.org](https://alg
 ### Step 3.1 - upstream and origin
 
 Before you start adding code or using Git branches, you need to set up your remotes to be able to update your local and remote (GitHub) AAA-repo.
-Currently, you should just have one remote, the `origin` remote.
+Currently, you should have just one remote, the `origin` remote.
 You can see your remotes by running:
 
 ```
@@ -133,7 +135,7 @@ git remote -v
 And you should see the following output:
 ![algorithm-archive local git remote without upstream](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/Screen_Shot_2018-07-05_at_01.18.54_algorithm-archive_local_git_remote_without_upstream.png)
 
-That means that you have only the origin remote:
+This means that you only have the origin remote:
 ![git overview remotes origin](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/git_overview_remotes_origin.png)
 
 This `origin` remote is a connection to your own AAA-repo on GitHub. This connection was automatically created by `Git`, when you cloned your AAA-repo.
@@ -153,7 +155,7 @@ Now you can print out your remotes again (with `git remote -v`) and you should s
 So your situation now looks like this:
 ![git overview remotes origin and upstream](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/git_overview_remotes_origin_and_upstream.png)
 
-Now that you have all the remotes you need, you can update your local and your GitHub AAA-repo, by running the following three commands:
+You have all the remotes you need set up now, so you can update your local and your GitHub AAA-repo, by running the following three commands:
 
 ```
 git checkout master
@@ -204,23 +206,24 @@ What exactly you need to change and all further steps like how to get your branc
 First of all, there are some things you need to know before you start adding your code:
 
 - *Only implement algorithms that are already in the AAA.*
-Don't just add (and later submit) code that's not implementing an existing algorithm.
-This code is not needed (for now) and the submissions (Pull Requests) will just get closed.
+  Don't just add (and later submit) code that's not implementing an existing algorithm.
+  This code is not needed (for now) and the submissions (Pull Requests) will just get closed.
 - *Take a look at the page of the algorithm you want to implement.*
-Look whether there are any code snippets (for example ones that show off functions) and make sure that your final code has these code parts as well.
-(If your language has a special behavior and you have no idea what you should show there, just leave it open and mention it later in the submission (Pull Request)).
+  Look whether there are any code snippets (for example ones that show off functions) and make sure that your final code has these code parts as well.
+  (If your language has a special behavior and you have no idea what you should show there, just leave it open and mention it later in the submission (Pull Request)).
 - *Make sure that you don't work on something that another person already works/worked on.*
-If you don't want to improve existing code but want to submit a new implementation to the AAA, take a look at the page of the algorithm you want to implement to see whether it's already in the AAA, and take a look at the [Pull Requests](https://github.com/algorithm-archivists/algorithm-archive/pulls) (looking for the algorithm you want to implement and the language you choose) to make sure that no one already submitted an implementation of it.
-You can, of course, always implement algorithms just for your own joy or improve existing code and submit that (in a Pull Request).
+  If you don't want to improve existing code but want to submit a new implementation to the AAA, take a look at the page of the algorithm you want to implement to see whether or not it's already in the AAA.
+  Also take a look at the [Pull Requests](https://github.com/algorithm-archivists/algorithm-archive/pulls) (looking for the algorithm you want to implement and the language you choose) to make sure that no one already submitted an implementation of it.
+  You can, of course, always implement algorithms just for your own joy or improve existing code and submit that (in a Pull Request).
 - *Only one language and one algorithm.*
-Each submission (Pull Request) should only include the implementation of one algorithm in one language.
-You can, of course, do more languages and algorithms, but you need to create a new branch for every new implementation you want to add. (By running: `git branch your-branch-name master`.
-This will create a new branch based on master. Make sure to update your master first.)
+  Each submission (Pull Request) should only include the implementation of one algorithm in one language.
+  You can, of course, do more languages and algorithms, but you need to create a new branch for every new implementation you want to add. (This can be achieved by running: `git branch your-branch-name master`.
+  This will create a new branch based on master. Make sure to update your master first.)
 
-After reading these notes above, you can start adding your code to the AAA.
+After reading the notes above, you can start adding your code to the AAA.
 
 First, you need to identify the algorithm you want to add code to.
-If you wanted to add some code for Bubble Sort, the directory of your interest is the `bubble_sort` directory which can be found at `algorithm-archive/contents`.
+If you want to add some code for Bubble Sort, the directory of your interest is the `bubble_sort` directory which can be found at `algorithm-archive/contents`.
 
 In this directory, you first need to create a new code directory for your language at `algorithm-archive/contents/chosen-algorithm/code`. The name of the code directory should be the name of the language and all lowercase (interesting cases are: C++, which has `c++`, and C#, which has `csharp`).
 After you created the new directory for your code, you can simply add all code files of the algorithm implementation.
@@ -255,7 +258,7 @@ So for each of these places where code gets imported, you need to add the follow
 ```
 
 The `multLangIdentifier` is important for GitBook to provide the language switcher that you see at the top of the algorithm pages.
-The identifier is simply the file ending of the language you want to add.
+The `multLangIdentifier` is simply the file ending of the language you want to add.
 
 > If you add a new language to the AAA, there is no `multLangIdentifier` existent for it yet.
 > Please take a look at the `book.json` located at the root of the book and add the following quite at the end of the file:
@@ -278,9 +281,10 @@ The identifier is simply the file ending of the language you want to add.
 > Please don't forget to add a comma after the last curly bracket of the previous entry.
 > The `abbrevation_of_your_language` is then the `multLangIdentifier` you need.
 
-The `highlightIdentifier` is another story though; here, you need to look at the existing code imports of your language to identify which `highlightIdentifier` you need.
-As an alternative, you can just look at the following folder: https://github.com/algorithm-archivists/highlight.js/tree/master/src/languages and use the name (without extension) of the file corresponding to your language.
-If you can't figure out what to input or it just doesn't work, just leave the `highlightIdentifier` blank and mention your issue later in the submission (Pull Request).
+The `highlightIdentifier` is another story though.
+Here, you can either look at the existing code imports of your language to identify which `highlightIdentifier` you need.
+Or you can just look at the following overview: <https://prismjs.com/#languages-list> and grab the identifier of your language.
+If you can't figure out what to input or it just doesn't work, leave the `highlightIdentifier` blank and mention your issue later in the submission (Pull Request).
 
 So, importing Python into the markdown file of the Euclidean Algorithm looks in the first two places like this:
 
@@ -303,11 +307,11 @@ And in the last place, where no line-ranges are needed, it looks like this:
 [import, lang="python"](code/python/euclidean_example.py)
 ```
 
-Now you can run `gitbook serve` again (or just let it rebuild automatically, if it is still running) and look at the page of the algorithm you're targeting again.
+Now you can run `gitbook serve` again (or just let it rebuild automatically, if it is still running) and look at the page of the algorithm you're targeting.
 You should now be able to select your chosen language at the top and you should see your code in all places where code examples should be.
 
 If that's not the case and something went wrong, please check that you imported everything in the correct way.
-If problems still exist, feel free to contact us on [Discord](https://discord.gg/Pr2E9S6).
+If problems still exist tho, feel free to contact us on [Discord](https://discord.gg/XRxWqdq).
 
 ### Step 3.4 - Committing
 
@@ -318,7 +322,7 @@ First of all, it's good to get an overview of the changes you made.
 You can get an overview by running `git status`.
 Here you should see the names of the files you modified and the name of the code directory you added.
 
-If that's not the case, please contact us on [Discord](https://discord.gg/Pr2E9S6) and describe your situation.
+If that's not the case, please contact us on [Discord](https://discord.gg/XRxWqdq) and describe your situation.
 
 If that _is_ the case, you can run `git add -A`.
 This command adds all changes you made.
@@ -361,7 +365,7 @@ git pull
 ```
 Just make sure that you're currently on the branch you want to push, by running `git status`.
 
-### Updating the local master branch - explanation
+### Updating the master branch - explanation
 
 Now you can also understand what the three commands you use to update your master do:
 
@@ -387,6 +391,7 @@ Now that you followed all the steps that enable you to properly use Git to add i
 A Pull Request is basically a request to the main AAA (i.e. the algorithm-archivists' AAA) to merge one of your branches into one of the algorithm-archivists' branches of the AAA.
 In your case, it's a request to merge the branch you created with your new implementation into the master branch.
 This is the way your code can get into the AAA and appear on [algorithm-archive.org](https://www.algorithm-archive.org).
+
 In this graphic you can see what connection a Pull Request is:
 ![git overview GitHub Pull Request](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/git_overview_GitHub_Pull_Request.png)
 
@@ -395,15 +400,15 @@ First of all, you need to navigate to your GitHub fork of the AAA. There you can
 ![Buttons for creating a Pull Request](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/Screen_Shot_2018-07-20_at_02.25.17_Buttons_for_creating_a_Pull_Request.png)
 
 After clicking one of these buttons, you need to make sure that the right branches are selected.
-You can see that in the following image: On the right side, `algorithm-archivists/algorithm-archive` and `master` should be selected and on the left side `your-name/algorithm-archive` and `name-of-your-branch`.
+You can see that in the following image: On the left side, `algorithm-archivists/algorithm-archive` and `master` should be selected and on the right side `your-name/algorithm-archive` and `name-of-your-branch`.
 ![Pull Request branches](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/Screen_Shot_2018-07-20_at_02.34.28_Pull_Request_branches.png)
 
 If the right things are selected, you just need to click the `Create pull request` button:
 ![Pull Request first Create Pull Request button](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/Screen_Shot_2018-07-20_at_02.41.21_Pull_Request_first_Create_Pull_Request_button.png)
 
 Now you're given an interface where you can insert a title and a description for your Pull Request.
-For the title, you should choose a sort descriptive title.
-If you implemented Bubble Sort in Python for example, you should make a title saying "Bubble Sort Python Implementation".
+For the title, you should choose a descriptive one.
+If you implemented Bubble Sort in Python for example, you should create a title saying "Bubble Sort Python Implementation".
 
 Then there's also the description.
 If you encountered a problem, have a question or would just like to say something, you can put it here.
@@ -426,10 +431,11 @@ Just checkout your branch locally (via `git checkout your-branch-name`), make co
 Since the PR uses your branch, the changes immediately show up after you pushed them.
 
 This review cycle then goes on until the reviewer is happy.
-If they are, they will approve your your Pull Request and merge it. Then your code is part of the algorithm-archivists AAA-repo and will therefore show up on the site (after a little while).
+If they are, they will approve your Pull Request and merge it.
+Then your code is part of the algorithm-archivists' AAA-repo and will therefore show up on the site (after a few minutes).
 
 ### Some Things to Keep in Mind
 
 - Always make sure to branch.
 - Make sure to always update your `master` branch before you create a new PR. (described at the end of [Step 3.1](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-31---upstream-and-origin) or [here](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#updating-the-local-master-branch---explanation))
-- You can always talk with us and engage with the AAA-community via another medium on [Discord](https://discord.gg/Pr2E9S6).
+- You can always talk with us and engage with the AAA-community on [Discord](https://discord.gg/XRxWqdq).
