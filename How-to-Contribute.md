@@ -7,6 +7,13 @@ If you encounter any questions or problems, feel free to hit us up on [Discord](
 
 So no more introduction and let's get started!
 
+> If you're already familiar with the git and GitHub workflow, you don't need to read the whole guide.
+> It is sufficient, if you only read through and understand the following steps, which are AAA-specific:
+> - [Step 1.2 - GitBook](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-12---gitbook)
+> - *maybe* [Step 1.3 - `.editorconfig`](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-13---editorconfig)
+> - [Step 2.3 - Building and running the AAA](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-23---building-and-running-the-aaa)
+> - [Step 3.3 - Adding code to your AAA-repo](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-33---adding-code-to-your-aaa-repo)
+
 ## Table of Contents
 
 - [Step 1 - Getting the Tools set up](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-1---getting-the-tools-set-up)
