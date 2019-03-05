@@ -58,7 +58,7 @@ Ultimately, James (Leios) typically writes the chapters and everyone else in the
 
 That's it.
 
-For the most part, we try to review code as soon as we can. That said, chapters are left up for a while so people can talk about them first.
+For the most part, we try to review code as soon as we can. That said, chapters are left up for a while so people can talk about them first. If your code is taking a while to review, please look at [this spreadsheet](https://docs.google.com/spreadsheets/d/1M5elgpDXzCIT1NLOKRSe70yhvIS-k-MtVntiXtoZ6R4/edit?usp=sharing) to see who can review the language you have provided. Also, feel free to review other code implemented in your language of choice if there are PR's available.
 
 ## How do I join the Algorithm Archivists organization?
 
