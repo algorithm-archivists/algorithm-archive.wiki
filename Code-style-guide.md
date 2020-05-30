@@ -5,6 +5,7 @@
 * [PHP](#php)
 * [Python](#python)
 * [Nim](#nim)
+* [Scratch](#scratch)
 
 ## General rules
 
@@ -70,3 +71,53 @@ The coding standard is [PEP 8](https://www.python.org/dev/peps/pep-0008/).
 
 ## Nim
 Please follow the official [nim style guide](https://nim-lang.org/docs/nep1.html).
+
+## Scratch
+
+### Reference
+Before submitting, remember to upload it [here](https://scratch.mit.edu). If you don't have an account, you can register one.
+### Textcode
+When submitting, use the **[Block Plugin](https://en.scratch-wiki.info/wiki/Block_Plugin) format** to write your code (or *part* of it, depending whether to include the interactive part of the code), and store it in `algorithm_name.txt`.
+#### Indentation
+- The indentation is **4 spaces** for every block inside a *`C-shaped`* block.
+- Blocks connected to a `define` block do **NOT** indent. 
+#### Spacing and parentheses
+- **Always** put a space between an *expression* (the one that is surrounded by different types of parentheses) and the rest of the block.
+- **Always** space between `//` and the rest of the comment, and between the block and `//`.
+- Do **not** space between multiple left parentheses or right parentheses.
+- Do **not** ignore the parentheses at the end of the line.
+#### Literals
+- If an literal is undistinguishable from some other literals (*usually* empty strings and a string with a couple of spaces), please explicitly mark which it is (using *comment*s).
+#### Separation between sections
+- **Always** separate different sections of blocks with **1** new line, even if it‘s not necessary.
+- Use **2** new lines to separate between different images **to be put on the website**.
+
+for example:
+```scratchblocks
+define my algo with (arg)
+if <(arg) = ( )> // 1 space here
+    ...
+else
+    ...
+
+define a new algo
+say [The quick brown fox jumps over a lazy dog]
+```
+### Svg image
+After then, **translate the text code into a _`.svg` image_** using [this](http://scratchblocks.github.io) (or [this](http://s3blocks.github.io)). and name it `algorithm_name.svg`.
+- It's recommended to check the image (possibly in a browser) to see if it's well-scaled. If *not*, you may need to open this file using `notepad` and change the first occurrence of `transform: scale(0.675)` to `transform: scale(1)`.
+- You should create 1 image for each part that requires importing.
+### putting into chapter
+- Put the 2 files mentioned into the corresponding folder. When add to the `.md` file, **follow the format**:
+```markdown
+{@ sample lang="scratch" @}
+<p>
+    <img  class="center" src=""path/to/svg/image.svg" style="width:40%"/>
+</p>
+```
+where `40%` *can* be changed depending on the effect you`d like.
+- At the last import, add this line in front of the html label:
+```markdown
+The code snippets were taken from this [Scratch project](https://scratch.mit.edu/projects/your-project-id)
+```
+where `snippets were` should be changed into `snippet was` if there's only this one import.
