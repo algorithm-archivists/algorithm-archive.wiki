@@ -9,7 +9,7 @@ So no more introduction and let's get started!
 
 > If you're already familiar with the git and GitHub workflow, you don't need to read the whole guide.
 > It is sufficient, if you only read through and understand the following steps, which are AAA-specific:
-> - [Step 1.2 - GitBook](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-12---gitbook)
+> - [Step 1.2 - Honkit](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-12---honkit)
 > - *maybe* [Step 1.3 - `.editorconfig`](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-13---editorconfig)
 > - [Step 2.3 - Building and running the AAA](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-23---building-and-running-the-aaa)
 > - [Step 3.3 - Adding code to your AAA-repo](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-33---adding-code-to-your-aaa-repo)
@@ -18,7 +18,7 @@ So no more introduction and let's get started!
 
 - [Step 1 - Getting the Tools set up](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-1---getting-the-tools-set-up)
   - [Step 1.1 - Git](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-11---git)
-  - [Step 1.2 - GitBook](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-12---gitbook)
+  - [Step 1.2 - Honkit](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-12---honkit)
   - [Step 1.3 - `.editorconfig`](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-13---editorconfig)
 - [Step 2 - Getting the AAA to run locally](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-2---getting-the-aaa-to-run-locally)
   - [Step 2.1 - Forking the AAA](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-21---forking-the-aaa)
@@ -42,19 +42,19 @@ So no more introduction and let's get started!
 To download the AAA to your local machine and to take various other actions, you need to download Git.
 Git can be downloaded for basically every system right here: https://git-scm.com/downloads
 
-### Step 1.2 - GitBook
+### Step 1.2 - Honkit
 
-The next thing we need is GitBook. It is the tool the AAA gets built with.
+The next thing we need is Honkit. It is the tool the AAA gets built with.
 By downloading it, you can do the same and therefore get the possibility to run the AAA locally.
 
-GitBook can be retrieved via NPM.
+Honkit can be retrieved via NPM.
 If you don't have NPM/Node.js installed on your system, you can download it here:
 https://nodejs.org/en/
 
-After you downloaded and installed Node.js, you can go ahead and download GitBook with the following command:
+After you downloaded and installed Node.js, you can go ahead and download Honkit with the following command:
 
 ```
-npm install gitbook-cli -g
+npm install honkit -g
 ```
 
 ### Step 1.3 - `.editorconfig`
@@ -110,17 +110,17 @@ Now that you have the AAA-repo on your machine, you first need to get all the pa
 This can be done by running:
 
 ```
-gitbook install
+npm install
 ```
 
 After the all packages are downloaded, you can run/serve the AAA with this command:
 
 ```
-gitbook serve
+npm run serve
 ```
 
 Once the command finishes, your terminal should've printed out something like the following:
-![algorithm-archive local gitbook serve](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/Screen_Shot_2018-07-20_at_03.58.40_algorithm-archive_local_gitbook_serve.png)
+![algorithm-archive local npm run serve](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/Screen_Shot_2018-07-20_at_03.58.40_algorithm-archive_local_gitbook_serve.png)
 
 This indicates that you successfully built the AAA! You can check out your local AAA by navigating to http://localhost:4000 in your browser.
 
@@ -252,7 +252,7 @@ There, you need to identify all instances of:
 The instances mark places where code gets imported into the page.
 The very last place should import all files you created.
 The other places often just target specific functions (for example just a `Sort()` function as an explanation, but not all other code).
-To identify which exact function is needed, run the book (described in [Step 2.3](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-23---building-and-running-the-aaa)) via `gitbook serve` and go to each code example.
+To identify which exact function is needed, run the book (described in [Step 2.3](https://github.com/algorithm-archivists/algorithm-archive/wiki/How-to-Contribute#step-23---building-and-running-the-aaa)) via `npm run serve` and go to each code example.
 
 In this image you can see which code imports correspond to which code examples (here: [Euclidean Algorithm](https://www.algorithm-archive.org/chapters/algorithms/euclidean_algorithm/euclidean_algorithm.html) with Python code):
 ![Euclidean Algorithm code imports python](https://github.com/algorithm-archivists/algorithm-archive/wiki/res/Euclidean_Algorithm_code_imports_python.png)
@@ -264,7 +264,7 @@ So for each of these places where code gets imported, you need to add the follow
 [import:maybeLineRange, lang="highlightIdentifier"](path/to/code)
 ```
 
-The `multLangIdentifier` is important for GitBook to provide the language switcher that you see at the top of the algorithm pages.
+The `multLangIdentifier` is important for Honkit to provide the language switcher that you see at the top of the algorithm pages.
 The `multLangIdentifier` is simply the file ending of the language you want to add.
 
 > If you add a new language to the AAA, there is no `multLangIdentifier` existent for it yet.
@@ -314,7 +314,7 @@ And in the last place, where no line-ranges are needed, it looks like this:
 [import, lang="python"](code/python/euclidean_example.py)
 ```
 
-Now you can run `gitbook serve` again (or just let it rebuild automatically, if it is still running) and look at the page of the algorithm you're targeting.
+Now you can run `npm run serve` again (or just let it rebuild automatically, if it is still running) and look at the page of the algorithm you're targeting.
 You should now be able to select your chosen language at the top and you should see your code in all places where code examples should be.
 
 If that's not the case and something went wrong, please check that you imported everything in the correct way.
@@ -434,7 +434,7 @@ It's not a bad thing, if we request changes and ask for improvements, we want im
 
 So, after someone reviewed your PR, you can just go ahead and correct the things the person pointed out.
 Doing that is fairly simple.
-Just checkout your branch locally (via `git checkout your-branch-name`), make corrections, run the book to check that everything is correct (via `gitbook serve`) and then finally push the changes to your branch (via `git push`).
+Just checkout your branch locally (via `git checkout your-branch-name`), make corrections, run the book to check that everything is correct (via `npm run serve`) and then finally push the changes to your branch (via `git push`).
 Since the PR uses your branch, the changes immediately show up after you pushed them.
 
 This review cycle then goes on until the reviewer is happy.
