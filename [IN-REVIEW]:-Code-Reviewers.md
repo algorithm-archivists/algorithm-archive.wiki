@@ -12,8 +12,8 @@ clojure
 coconut | [@amaras]
 c++
 emojicode
-Fortran
-gnuplot
+Fortran | [@leios]
+gnuplot | [@leios]
 go
 haskell
 java
@@ -29,7 +29,7 @@ python | [@ntindle]
 ruby
 rust
 scala
-scratch
+scratch | [@leios]
 swift
 typescript | [@ntindle]
 viml
@@ -44,6 +44,7 @@ Docker | [@ntindle] [@ShadowMitia]
 Github Actions | [@ntindle]
 Honkit |
 Scons | [@amaras]
+Chapters | [@leios]
 
 [@leios]: https://github.com/leios
 [@ntindle]: https://github.com/ntindle
