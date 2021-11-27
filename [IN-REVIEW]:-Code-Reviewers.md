@@ -39,14 +39,13 @@ If you are comfortable reviewing a toolchain change, please add yourself to the 
 
 Feature | Reviewers
 -|-
-Honkit | 
+Dev Container | [@ntindle] [@ShadowMitia]
+Docker | [@ntindle] [@ShadowMitia]
 Github Actions | [@ntindle]
-Docker | [@ntindle]
-Dev Container | [@ntindle]
+Honkit |
 Scons | [@amaras]
-Verifier | [@stormofice]
 
 [@leios]: https://github.com/leios
 [@ntindle]: https://github.com/ntindle
 [@amaras]: https://github.com/amaras
-[@stormofice]: https://github.com/stormofice
+[@ShadowMitia]: https://github.com/ShadowMitia
