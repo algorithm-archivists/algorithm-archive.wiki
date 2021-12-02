@@ -86,14 +86,14 @@ MathJax.Hub.Queue(["Typeset",MathJax.Hub]);
     * **Video:** Please try to keep the videos relatively compressed (within the MB range). In general, you shouldn't need to be higher than 1080p. Also: please keep them silent, if possible. Please remember that we would *eventually* like to print out the algorithm archive, so the easier it is to turn your video into a graphic, the better it is for the chapter!
         * If using FFMPEG to make the video, please create an appropriate [pallette](https://stackoverflow.com/questions/47961712/generate-color-palette-from-an-image-for-ffmpeg).
         * To add the video, I usually use html, like so:
-```
-<div style="text-align:center">
-<video style="width:70%" controls loop>
-  <source src="res/GE_vis.mp4" type="video/mp4">
-Your browser does not support the video tag.
-</video>
-</div>
-```
+        ```
+        <div style="text-align:center">
+        <video style="width:70%" controls loop>
+          <source src="res/GE_vis.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+        </video>
+        </div>
+        ```
     * **Images:** In general, images shouldn't need to be bigger than 1920x1080. SVGs are preferred, but no manditory. I usually add the images with html, like so:
 ```
 <img class="center" src="res/servois_1800.png" alt="Servois' 1800 table"  style="width:80%">
