@@ -56,3 +56,52 @@ As a chapter contributor, you are not required to be present for discussions rel
 We will also notify you when any changes are made that modify the scope or organization of the Algorithm Archive in the future.
 
 If you do not wish to take part in these discussions at any time in the future, please let James Schloss (Leios) know.
+
+## Technical FAQ
+
+1. **I want to use LaTeX!** All LaTeX should work with mathjax and will need two `$`s to work correctly. For example, `$$x$$` will render as $$x$$. That said, sometimes the math might not load properly without a refresh. To fix this, put the following at the bottom of your chapter:
+```
+<script>
+MathJax.Hub.Queue(["Typeset",MathJax.Hub]);
+</script>
+```
+2. **How do I add my chapter to the sidebar?** Update the `SUMMARY.md` file in the root directory. Note that we have not set an official ordering for chapters yet, but we might in the future.
+3. **How do I import code into a chapter?** For this, we use 2 different Honkit packages: `include-codeblock` and `theme`. These both do different things
+    * `include-codeblock`: This allows you to import code from another file with `[import, lang:"typescript"](code/typescript/gauss_easter.ts)`. There are a few important things to note:
+        * The `import` function can be used to import a full file (just `import`) or specific lines of the file with `import:1-2`.
+        * All supported languages can be found in `book.json` in the root directory. The `lang:language` specification is necessary for syntax highlighting.
+    * `theme`: This allows users to switch languages in the upper left-hand corner and looks like this:
+    ```
+{% method %}
+{% sample lang="jl" %}
+[import:27-46, lang:"julia"](code/julia/1d_convolution.jl)
+{% sample lang="cs" %}
+[import:63-84, lang:"csharp"](code/csharp/1DConvolution.cs)
+{% sample lang="py" %}
+[import:20-31, lang:"python"](code/python/1d_convolution.py)
+{% endmethod %}
+    ```
+    Again, the language extensions can be found in `book.json`
+4. **How do I tell a compelling story?** Honestly, I don't even know. The truth is that when you learned the algorithm you are writing about for the first time, there was probably an "aha" moment where everything clicked. Try to recreate that. Visuals help a lot. If you can, please add these to your chapter.
+5. **How do I add images and videos?** Right now, all images and videos are added directly to the AAA repository unless they are video abstracts put on another platform like youtube.
+    * **Video:** Please try to keep the videos relatively compressed (within the MB range). In general, you shouldn't need to be higher than 1080p. Also: please keep them silent, if possible. Please remember that we would *eventually* like to print out the algorithm archive, so the easier it is to turn your video into a graphic, the better it is for the chapter!
+        * If using FFMPEG to make the video, please create an appropriate [pallette](https://stackoverflow.com/questions/47961712/generate-color-palette-from-an-image-for-ffmpeg).
+        * To add the video, I usually use html, like so:
+        ```
+<div style="text-align:center">
+<video style="width:70%" controls loop>
+  <source src="res/GE_vis.mp4" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+</div>
+        ```
+    * **Images:** In general, images shouldn't need to be bigger than 1920x1080. SVGs are preferred, but no manditory. I usually add the images with html, like so:
+    ```
+<img class="center" src="res/servois_1800.png" alt="Servois' 1800 table"  style="width:80%">
+    ```
+5. **How do I cite papers?** For this, we use the `bibtex-cite` plugin. Please add the bibtex entries to the `literature.bib` file in the root directory and use `{{ "bien2004" | cite }}` to cite inline. Also add this blurb to the bottom of the chapter:
+```
+### Bibliography
+
+{% references %} {% endreferences %}
+```
