@@ -70,7 +70,7 @@ MathJax.Hub.Queue(["Typeset",MathJax.Hub]);
     * `include-codeblock`: This allows you to import code from another file with `[import, lang:"typescript"](code/typescript/gauss_easter.ts)`. There are a few important things to note:
         * The `import` function can be used to import a full file (just `import`) or specific lines of the file with `import:1-2`.
         * All supported languages can be found in `book.json` in the root directory. The `lang:language` specification is necessary for syntax highlighting.
-    * `theme`: This allows users to switch languages in the upper left-hand corner and looks like this:
+    * `theme`: This allows users to switch languages in the upper left-hand corner (language tags can be found in `book.json`) and looks like this:
 ```
 {% method %}
 {% sample lang="jl" %}
@@ -81,7 +81,6 @@ MathJax.Hub.Queue(["Typeset",MathJax.Hub]);
 [import:20-31, lang:"python"](code/python/1d_convolution.py)
 {% endmethod %}
 ```
-    Again, the language extensions can be found in `book.json`
 4. **How do I tell a compelling story?** Honestly, I don't even know. The truth is that when you learned the algorithm you are writing about for the first time, there was probably an "aha" moment where everything clicked. Try to recreate that. Visuals help a lot. If you can, please add these to your chapter.
 5. **How do I add images and videos?** Right now, all images and videos are added directly to the AAA repository unless they are video abstracts put on another platform like youtube.
     * **Video:** Please try to keep the videos relatively compressed (within the MB range). In general, you shouldn't need to be higher than 1080p. Also: please keep them silent, if possible. Please remember that we would *eventually* like to print out the algorithm archive, so the easier it is to turn your video into a graphic, the better it is for the chapter!
