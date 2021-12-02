@@ -94,7 +94,7 @@ MathJax.Hub.Queue(["Typeset",MathJax.Hub]);
         </video>
         </div>
         ```
-    * **Images:** In general, images shouldn't need to be bigger than 1920x1080. SVGs are preferred, but no manditory. I usually add the images with html, like so:
+    * **Images:** In general, images shouldn't need to be bigger than 1920x1080. SVGs are preferred, but not manditory. I usually add the images with html, like so:
     ```
     <img class="center" src="res/servois_1800.png" alt="Servois' 1800 table"  style="width:80%">
     ```
