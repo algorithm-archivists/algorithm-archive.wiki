@@ -71,16 +71,16 @@ MathJax.Hub.Queue(["Typeset",MathJax.Hub]);
         * The `import` function can be used to import a full file (just `import`) or specific lines of the file with `import:1-2`.
         * All supported languages can be found in `book.json` in the root directory. The `lang:language` specification is necessary for syntax highlighting.
     * `theme`: This allows users to switch languages in the upper left-hand corner (language tags can be found in `book.json`) and looks like this:
-```
-{% method %}
-{% sample lang="jl" %}
-[import:27-46, lang:"julia"](code/julia/1d_convolution.jl)
-{% sample lang="cs" %}
-[import:63-84, lang:"csharp"](code/csharp/1DConvolution.cs)
-{% sample lang="py" %}
-[import:20-31, lang:"python"](code/python/1d_convolution.py)
-{% endmethod %}
-```
+    ```
+    {% method %}
+    {% sample lang="jl" %}
+    [import:27-46, lang:"julia"](code/julia/1d_convolution.jl)
+    {% sample lang="cs" %}
+    [import:63-84, lang:"csharp"](code/csharp/1DConvolution.cs)
+    {% sample lang="py" %}
+    [import:20-31, lang:"python"](code/python/1d_convolution.py)
+    {% endmethod %}
+    ```
 4. **How do I tell a compelling story?** Honestly, I don't even know. The truth is that when you learned the algorithm you are writing about for the first time, there was probably an "aha" moment where everything clicked. Try to recreate that. Visuals help a lot. If you can, please add these to your chapter.
 5. **How do I add images and videos?** Right now, all images and videos are added directly to the AAA repository unless they are video abstracts put on another platform like youtube.
     * **Video:** Please try to keep the videos relatively compressed (within the MB range). In general, you shouldn't need to be higher than 1080p. Also: please keep them silent, if possible. Please remember that we would *eventually* like to print out the algorithm archive, so the easier it is to turn your video into a graphic, the better it is for the chapter!
@@ -95,12 +95,12 @@ MathJax.Hub.Queue(["Typeset",MathJax.Hub]);
         </div>
         ```
     * **Images:** In general, images shouldn't need to be bigger than 1920x1080. SVGs are preferred, but no manditory. I usually add the images with html, like so:
-```
-<img class="center" src="res/servois_1800.png" alt="Servois' 1800 table"  style="width:80%">
-```
+    ```
+    <img class="center" src="res/servois_1800.png" alt="Servois' 1800 table"  style="width:80%">
+    ```
 5. **How do I cite papers?** For this, we use the `bibtex-cite` plugin. Please add the bibtex entries to the `literature.bib` file in the root directory and use `{{ "bien2004" | cite }}` to cite inline. Also add this blurb to the bottom of the chapter:
-```
-### Bibliography
-
-{% references %} {% endreferences %}
-```
+    ```
+    ### Bibliography
+    
+    {% references %} {% endreferences %}
+    ```
