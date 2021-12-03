@@ -10,8 +10,8 @@ It is written in an FAQ-like style.
 
 ## Where can I learn more about the topic "Code of Conduct"?
 
-The [Open Source Guide about the topic "Code of Conduct"](https://opensource.guide/code-of-conduct/) provides a good explanation and holds much valuable information.
-Also [the website of the Contributor Covenant](https://www.contributor-covenant.org/) (the Code of Conduct of the Algorithm Archive is a modification of it) provides more insights.
+The [Open Source Guide about the "Code of Conduct"](https://opensource.guide/code-of-conduct/) provides a good explanation and has a bunch of valuable information.
+Also [the website of the Contributor Covenant](https://www.contributor-covenant.org/) (from which the Algorithm Archive's code of conduct is derived) provides more insight.
 
 ## Where does the Code of Conduct take effect?
 
@@ -34,7 +34,7 @@ Notable examples of Algorithm Archive project spaces are:
 ## What happens if someone violates the Code of Conduct?
 *or "How does the Code of Conduct get enforced?"*
 
-The contact person, who receives the report, will follow the workflow described in [Section 4 of the Open Source Guide about the topic "Code of Conduct"](https://opensource.guide/code-of-conduct/#enforcing-your-code-of-conduct).
+The contact person, who receives the report, will follow the workflow described in [Section 4 of the Open Source Guide about the "Code of Conduct"](https://opensource.guide/code-of-conduct/#enforcing-your-code-of-conduct).
 
 ## How can I report violations?
 
